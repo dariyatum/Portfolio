@@ -29,6 +29,7 @@ nav{
     justify-content: space-between;
     align-items: center;
     margin: auto;
+
 }
 .logo{
     width: 100px;
@@ -759,6 +760,9 @@ nav{
         width: 100%;
         position: relative;
     }
+    .container{
+        
+    }
     .menu ul li {
         width: 80%;
 
@@ -1091,4 +1095,5 @@ nav{
         font-size: 10px;
     }
 }
+
 
