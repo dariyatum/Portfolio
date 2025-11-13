@@ -1,18 +1,11 @@
 body{
-    width: 100%;
     max-width: 100%;
     font-family: "Onest", sans-serif;
-    display: flex;justify-content: center;
+    margin: 0;
 
 
 }
-body{
- margin: 0;
-    background-color: rgb(255, 75, 75);
-    width: 100%;
-    max-width: 100%;
 
-}
 html{
     scroll-padding: 130px;
     scroll-behavior: smooth;
@@ -21,10 +14,14 @@ header{
     background-color: rgb(255, 255, 255);
     width: 100%;
     position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
 }
 nav{
     width: 90%;
-    height: 100%;
+    max-width: 1080px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -33,7 +30,6 @@ nav{
 }
 .logo{
     width: 100px;
-    height: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -46,9 +42,6 @@ nav{
 
 }
 .menu{
-    width: 80%;
-    height: 100px;
-    float: left;
     padding: 0;
     display: flex; 
     justify-content:center;
@@ -87,6 +80,7 @@ nav{
     border: none;
     text-decoration: none;
     
+    
 
 }
 .download-btn:hover{
@@ -94,18 +88,16 @@ nav{
     transition: 0.4s;
 }
 
-
-
-.container{
-    width: 100%;
-    height: auto;
-    overflow: hidden;
-    background-color: rgb(255, 255, 255);
-}
 .hero-section{
-    width: 100%;
-    height: 550px;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     margin-top: 127px;
+    padding: 0 100px;
+
 }
 .text{
     border-radius: 25px;
@@ -133,8 +125,8 @@ nav{
 
 }
 .title{
-    width: 1200px;
-    height: 246px;
+    max-width: 1200px;
+
     margin: auto;
     display: block;
     justify-content: center;
@@ -171,71 +163,37 @@ nav{
 
 
 .company{
-    width: 100%;
-    height: 102px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 .company img{
-    width: 100%;
-    height: 100%;
+
+    max-width: 1200px;
+
     object-fit: cover;
 }
 
 .section2{
-    width: 100%;
-    height: 304px;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+    
 }
 .section2 img{
+    max-width: 1200px;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    object-fit: contain;
 }
 .section3{
-    width: 80%;
-    height: 526px;
+    max-width: 1200px;
+    width: 100%;
     display: flex;
     justify-content: center;
     margin: auto;
     background-color:white
 }
-.section3-1{
-    width: 29.72%;
-    height: 100%;
-    background-color: rgb(255, 255, 255);
-    margin: 0 10px;
-    float: left;
-    text-align: center;
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-}
-.section3-1-ex h1{
-    font-size:96px;
-    margin: 0;
-    padding: 0;
-        font-family: "Onest", sans-serif;
-}
-.section3-1-ex p{   
-    font-size: 15px;
-        font-family: "Onest", sans-serif;
-        padding: 0%;
-        margin: 0;
-        text-align: center;
-}
-.section3-1-ex-pic{
-    width: 100%;
-    height: 250px;
-}
-.section3-1-ex-pic img{
-    width: 80%;
-}
-.section3-1 {
-    
-}
-.container{
-    background-color: rgb(255, 255, 255);
-    width: 80%;
-    height: auto;
-}
+
+
 .title4{
     width: 357px;
     height: 51px;
@@ -252,8 +210,8 @@ nav{
     text-align: center;
 }
 .section4{
-    width: 100%;
-    height: 387px;
+    max-width: 1200px;
+    margin: 0 auto;
     display: flex;
     justify-content:space-between ;
     align-items: center;
@@ -264,7 +222,6 @@ nav{
 
 .project{
     width: 380px;
-    height: 100%;
     overflow: hidden;
     margin: auto;
 }
@@ -316,12 +273,12 @@ nav{
 
 /* About */
 .about{
-    width: 100%;
-    height: auto;
+     max-width: 1200px;
+    margin: 0 auto;
 }
 .section1{
-    width: 100%;
-    height: auto;
+    max-width: 1200px;
+    margin: 0 auto;
     display: flex;
     align-items: center;
     flex-direction: column;
@@ -330,6 +287,7 @@ nav{
 }
 .id-pic{
     width: 300px;
+    max-width: 25%;
 }
 .section1 h3{
     font-size: 48px;
@@ -343,6 +301,7 @@ nav{
 }
 .menu-design{
     width: 90%;
+    max-width: 1080px;
     height: 51px;
     display: flex;
     justify-content: center;
@@ -378,8 +337,8 @@ nav{
     text-align: center;
 }
 .programing-lan1{
-    width: 100%;
-    height: 153px;
+    max-width: 1200px;
+    margin: 0 auto;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -393,8 +352,8 @@ nav{
     margin-bottom: 20px;
 }
 .softskills{
-    width: 100%;
-    height: 153px;
+    max-width: 1200px;
+    margin: 0 auto;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -403,7 +362,7 @@ nav{
 
 .sk{
     width: 122px;
-    height: 128px;
+   max-width: 10.16%;
     border-radius: 20px;
     background-color: white;
     text-align: center;
@@ -428,7 +387,8 @@ nav{
 }
 
 .school-experiences{
-    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
     margin: 20px 0;
     display: flex;
     justify-content: center;
@@ -437,9 +397,11 @@ nav{
 }
 .school-experiences img{
     width: 424px;
+    max-width: 35.33%;
 }
 .school-text{
     width: 485px;
+    max-width: 40.416%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -467,6 +429,7 @@ nav{
 }
 .rate{
     width: 100%;
+    max-width:484.98%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -477,6 +440,7 @@ nav{
 }
 .rate-left{
     width: 221px;
+    max-width: ;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -493,7 +457,8 @@ nav{
     font-size: 13px;
 }
 .work-ex{
-    width: 100%;
+        max-width: 1200px;
+    margin: 0 auto;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -513,7 +478,8 @@ nav{
     margin: 5px;
 }
 .resume-text{
-    width: 432px;
+    width: 36%;
+    max: width 432px;;
     text-align: center;
 }
 .resume-text h1{
@@ -546,8 +512,8 @@ nav{
 /* Project */
 
 .project-base{
-    width: 100%;
-    height: auto;
+      max-width: 1200px;
+    margin: auto;
     text-align: center;
 
 }
@@ -555,7 +521,8 @@ nav{
 /* Contact */
 
 .contact{
-    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
     height: auto;
     text-align: center;
 }
@@ -563,15 +530,20 @@ nav{
     font-size: 24px;
 
 }
+.mycontact{
+    width: 341px;
+    margin: 10px;
+}
 .contact-sec{
-    width: 100%;
+       max-width: 1200px;
+    margin: 0 auto;
     height: auto;
     display: flex;
     justify-content: center;
     align-items: center;}
 .sec1{
-    width: 661px;
-    height: 100%;
+    width: 55.083%;
+    max-width: 661px;
 
     display: flex;
     justify-content: center;
@@ -580,8 +552,8 @@ nav{
     margin: 0 10px;
 }
 .card-main{
-    width: 100%;
-    height: 141px;
+    width: 49.3333%;
+   max-width:580px;
     padding: 10px;
     box-sizing: border-box;
     display: flex;
@@ -590,7 +562,8 @@ nav{
 }
 .card{
     width: 50%;
-    height: 121px;
+    max-width: 290px;
+    
 }
 .card h1{
     font-size: 24px;
@@ -600,12 +573,38 @@ nav{
     font-weight: bold;
 }
 .career{
-    width: 370px;}
+    width: 370px;
+    
+}
+.emailme{
+    width: 119px;
+}
+.ach{
+    width: 119px;
+    background-color: yellow;
+    
+}
+.keepintouch .ach{
+    background-color: green;
+    font-size: 10px;
+}
+.keepintouch .emailme{
+    background-color: green;
+    font-size: 10px;
+}
 .label-text{
     font-size: 15px;
     font-family: "Onest", sans-serif;
     font-weight: bold;
     margin: 10px;
+}
+.sec1{
+    width: 580px;
+    max-width: 48.333%;
+}
+.sec1 form{
+    width: 478px;
+    max-width: 39.83%;
 }
 .input-{
     width: 450px;
@@ -613,12 +612,14 @@ nav{
     height: 44px;
     border: 2px solid black;
     border-radius: 10px;
+
 }
 .input-long{
     height: 121px;
 }
 .row2{
-    width: 100%;
+      max-width: 1200px;
+    margin: 0 auto;
     height: 240px;
 
     display: flex;
@@ -627,6 +628,7 @@ nav{
 }
 .a1{
     width: 49%;
+    max-width: 600px;
     height: 100%;
 
     display: flex;
@@ -636,7 +638,8 @@ nav{
 
 }
 .roww{
-    width: 100%;
+       max-width: 1200px;
+    margin: 0 auto;
     height: 40px;
     display: flex;
     justify-content:center;
@@ -684,22 +687,25 @@ nav{
 /* Footer */
 
 .footerr{
-    width: auto;
-    height: auto;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+
 }
-.footer{
+.footerr img{
+    object-fit: contain;
     width: 100%;
-    height: auto;
-   background-color: rgb(255, 255, 255);
-   margin-bottom: 20px;
-   object-fit: contain;
-   
+    max-width: 1200px;
 }
+
+   
 
 .footer span {
 }   
 .keepintouch{
-    width: 100%;
+       max-width: 1200px;
+    margin: 0 auto;
     height:51px;
     text-align: center;
     display: flex;
@@ -717,7 +723,8 @@ nav{
     margin: 24px;
 }
 .social-media{
-    width: 100%;
+       max-width: 1200px;
+    margin: 0 auto;
     height: 97px;
     text-align: center;
     display: flex;
@@ -739,8 +746,8 @@ nav{
 
 
 
-#menu{
-    display: none;
+@media screen and (max-width:1080px){
+    .
 }
 @media screen and (max-width:768px){
 
@@ -757,85 +764,15 @@ nav{
         position: relative;
     }
     .container{
+        overflow: visible
+        ;
         
     }
-    .menu ul li {
-        width: 80%;
 
-    }
-    .menu{
-        position: absolute;
-        right: -176px;
-        top: 147px;
-    }
-     .menu a {
-          width: 100%;
-          padding: 15px;
-          border-radius: 0;
-          border-top: 0.5mm solid rgb(52, 53, 71);
-
-        }
-        .menu ul li a{
-            border-radius: 0;
-        }
     .download-btn{
         display: none;
     }
-    .menu ul li  {
-          flex-direction: column;
-          justify-content: left;
-          background-color: rgb(162, 162, 162);
-        }
-        .menu .logo {
-          width: 100%;
-        }
-        .menu .logo label {
-          display: block;
-          cursor: pointer;
-          position: relative;
-          width: 30px;
-          height: 30px;
-        }
-        .menu .logo label::before {
-          position: absolute;
-          content: "menu";
-          font-family: "Material Icons";
-          top: 0;
-          left: 0;
-          font-size: 30px;
-        }
-        .menu .items {
-          width: 100%;
-          flex-direction: column;
-          max-height: 0;
-          overflow: hidden;
-          transition: 0.5s ease-in-out;
-        }
-        .menu .item {
-          width: 100%;
-          padding: 15px;
-          border-radius: 0;
-          border-top: 0.5mm solid rgb(52, 53, 71);
-        }
-        #menu:checked ~ .items {
-          max-height: 500px;
-        }
-        #menu:checked ~ .logo label::before {
-          content: "close";
-        }
-    #menu{
-        display: inline;
-          content: "menu";
-          font-size: 30px;
-          font-family: "Material Icons";
-    }
 
-           #menu:checked ~ .item {
-          max-height: 500px;
-        }
-        #menu:checked ~ .logo label::before {
-          content: "close";
-        }
     .logo{
         width: 100%;
         justify-content: left;
@@ -851,12 +788,11 @@ nav{
         font-size: 13px;
     }
     .hero-section{
-        height: auto;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
     }
-    .text{
-        width: 150px;
-        height: 30px;
-    }
+
     .text p{
         font-size: 15px;
     }
@@ -1100,18 +1036,27 @@ nav{
         width: 100%;
         justify-content: left;
     }
+    body{
+    }
     .logo img{
         width: 80px;
         
     }
     .header{
-        width: 100%;
+        width: 100%;      
+        top: 0;
+        left: 0;
     }
     .nav{
         width: 100%;
+  
     }
     .menu{
         width: 100px;
+        background-color: green;
+        display:flex;
+        
+        font-size: 2px;
     }
     .section3{
         width: 100%;
@@ -1183,6 +1128,8 @@ nav{
     .skillss{
         width: 1px;
 
+    }
+    .text{
     }
     .ortjes {
         width: 100px;
@@ -1281,6 +1228,9 @@ nav{
         margin: 0;
 
     }
+    .text{
+        width: auto;
+    }
     .resume-text a{
         font-size: 10px;
         padding: 4px;
@@ -1288,6 +1238,85 @@ nav{
     }
     .project-base h1{
         font-size: 20px;
+    }
+    .contact{
+        width: 100%;
+        max-width: 360px;
+    }
+    .contact h1{
+        font-size: 10px;
+    }
+    .mycontact p{
+        font-size: 7px;
+    }
+    .mycontact{
+        width: auto;
+    }
+    .contact-sec{
+        max-width: 360px;
+        width: 100%;
+        display: block;
+        background-color: rgb(255, 255, 255);
+    }
+    .keep{
+        margin: auto;
+    }
+    .sec1{
+        width: 55.083%;
+        max-width: 360px;
+    }
+    .card-main{
+        width: 100%;
+
+    }
+    .card{
+        width: 50%;
+        max-width: 180px;
+        margin: 10px;
+
+    }
+    .card h1{
+        font-size: 10px;
+    }
+    .card p{
+        font-size: 10px;
+    }
+    .a1{
+        height: auto;
+        margin: auto;
+    }
+    .row2{
+        width: 100%;
+        display: block;
+    }
+    .roww{
+        width: 176px;;
+    }
+    .roww a{
+        font-size: 8px;
+        margin: 0;
+    }
+    .a1 label{
+        font-size: 9px;
+    }
+    .a1 input{
+        width: 10px;
+    }
+    .a1 a{
+        font-size: 10px;
+    }
+    .emailme{
+        font-size: 10px;
+        
+    }
+    .social-media{
+        max-width: 360px;
+        width: 100%;
+
+    }
+    .social-media a{
+        margin: 5px;
+        font-size: 10px;
     }
 }
 
