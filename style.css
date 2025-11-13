@@ -18,10 +18,11 @@ header{
     left: 0;
     display: flex;
     justify-content: space-between;
+    z-index: 1000; /* optional but keeps it above the page content */
 }
 nav{
     width: 90%;
-    max-width: 1080px;
+    max-width: 1200px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -79,10 +80,18 @@ nav{
     border-radius: 25px;
     border: none;
     text-decoration: none;
-    
-    
-
+    transform: scale(1);
 }
+.download-btn:hover{
+    transform: scale(1.1);
+}
+.sidebar{
+    display: none;
+}
+.menu-button{
+    display: none;
+}
+
 .download-btn:hover{
     background-color: grey;
     transition: 0.4s;
@@ -109,7 +118,25 @@ nav{
     justify-content: center;
     align-items: center;
     margin: auto;
+    overflow: hidden; /* Ensures the content is not revealed until the animation */
+  border-right: .15em solid orange; /* The typwriter cursor */
+  white-space: wrap; /* Keeps the content on a single line */
+  margin: 0 auto; /* Gives that scrolling effect as the typing happens */
+  letter-spacing: .15em; /* Adjust as needed */
+  animation: 
+    typing 3.5s steps(40, end),
+    blink-caret .75s step-end infinite;
     
+}
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+/* The typewriter cursor effect */
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: rgb(55, 55, 55); }
 }
 .text p{
     font-size: 24px;
@@ -125,6 +152,7 @@ nav{
 
 }
 .title{
+
     max-width: 1200px;
 
     margin: auto;
@@ -132,8 +160,16 @@ nav{
     justify-content: center;
     align-items: center;
     font-family: "Onest", sans-serif;
-
+    overflow: hidden; /* Ensures the content is not revealed until the animation */
+  border-right: .15em solid rgb(94, 56, 56); /* The typwriter cursor */
+  white-space: nowrap; /* Keeps the content on a single line */
+  margin: 0 auto; /* Gives that scrolling effect as the typing happens */
+  letter-spacing: .15em; /* Adjust as needed */
+  animation: 
+    typing 3.5s steps(40, end),
+    blink-caret .75s step-end infinite;
 }
+
 .title h2{
      font-size: 64px;
      margin: 0%;
@@ -159,12 +195,23 @@ nav{
     align-items: center;
     display: flex;
     margin: auto;
+    transform: scale(1);
+    padding: 5px 10px;
+}
+.download-btn1:hover{
+    transform: scale(1.1);
+    transition: 0.4s;
+}
+.company img:hover{
+    transform: scale(1.009);
+    transition: 0.4s;
 }
 
 
 .company{
     max-width: 1200px;
     margin: 0 auto;
+    overflow: hidden;
 }
 .company img{
 
@@ -177,7 +224,12 @@ nav{
     max-width: 1200px;
     margin: 0 auto;
     overflow: hidden;
+    transform: scale(1);
     
+}
+.section:hover{
+    transform: scale(1.009);
+    transition: 0.4s;
 }
 .section2 img{
     max-width: 1200px;
@@ -204,6 +256,19 @@ nav{
     display: flex;
     justify-content: center;
     align-items: center;
+    transform: scale(1);
+    overflow: hidden; /* Ensures the content is not revealed until the animation */
+  border-right: .15em solid rgb(188, 188, 188); /* The typwriter cursor */
+  white-space: nowrap; /* Keeps the content on a single line */
+  margin: 0 auto; /* Gives that scrolling effect as the typing happens */
+  letter-spacing: .15em; /* Adjust as needed */
+  animation: 
+    typing 3.5s steps(40, end),
+    blink-caret .75s step-end infinite;
+}
+.title p:hover{
+    transform: scale(1.1);
+    transition: 0.4s;
 }
 .title4 p{
     font-size: 24px;
@@ -267,6 +332,15 @@ nav{
     color: rgb(154, 154, 154);
     text-align: center;
     width: 100%;
+    display: flex;
+    overflow: hidden; /* Ensures the content is not revealed until the animation */
+  border-right: .15em solid orange; /* The typwriter cursor */
+  white-space: wrap; /* Keeps the content on a single line */
+  margin: 0 auto; /* Gives that scrolling effect as the typing happens */
+  letter-spacing: .15em; /* Adjust as needed */
+  animation: 
+    typing 3.5s steps(40, end),
+    blink-caret .75s step-end infinite;
 }
 
 
@@ -766,7 +840,14 @@ nav{
         width: 100%;
         position: relative;
     }
-    .side-bar{
+    .menu-button{
+        display: block;
+    }
+    .menu .item{
+        display: none;
+    }
+
+    .sidebar{
         display: flex;
         position: fixed ; 
         top: 0%;
@@ -780,13 +861,6 @@ nav{
         flex-direction: column;
          align-items: flex-start;
          justify-content: flex-start;
-    }
-    @media(max-width:768px)
-    .side-bar li{
-        width: 100%;
-    }
-    .side-bar a{
-
     }
     .container{
         overflow: visible
@@ -1343,5 +1417,32 @@ nav{
         margin: 5px;
         font-size: 10px;
     }
+    .sidebar li {
+  width: 100%;
+  text-align: left;
 }
+
+.sidebar a {
+  display: block;
+  width: 100%;
+  padding: 10px 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: black;
+}
+
+.sidebar a:hover {
+  background-color: #eee;
+}
+}
+
+
+
+
+
+
+
+
+
+
 

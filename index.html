@@ -13,6 +13,7 @@
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link
       href="https://fonts.googleapis.com/css2?family=Plaster&display=swap"
       rel="stylesheet"
@@ -39,18 +40,18 @@
             <img src="Logo.png" alt="">
         </div>
         <div class="menu">
-            <ul class="side-bar">
+            <ul class="sidebar">
                    <li onclick=toggleSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/></svg></a></li>
-              <li><a href="#home" class="item">Home</a></li>
-              <li><a href="#about" class="item">About</a></li>
-              <li><a href="#project" class="item">Project</a></li>
-              <li><a href="#contact" class="item">Contact</a></li>
+              <li><a href="#home" class="item menus">Home</a></li>
+              <li><a href="#about" class="item menus">About</a></li>
+              <li><a href="#project" class="menus">Project</a></li>
+              <li><a href="#contact" class="menus">Contact</a></li>
             </ul>
             <ul>
-              <li><a href="#home" class="item">Home</a></li>
-              <li><a href="#about" class="item">About</a></li>
-              <li><a href="#project" class="item">Project</a></li>
-              <li><a href="#conta ct" class="item">Contact</a></li>
+              <li><a href="#home" class="item menus">Home</a></li>
+              <li><a href="#about" class="item menus">About</a></li>
+              <li><a href="#project" class="item menus">Project</a></li>
+              <li><a href="#contact" class="item menus">Contact</a></li>
          <li class="menu-button" onclick=toggleSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/></svg></a></li>
             </ul>
         </div>
@@ -73,10 +74,10 @@
     <div class="company">
       <img src="company.png" alt="">
     </div>
-    <div class="section2">
+    <div class="section2"data-aos="fade-right">
       <img src="chhai2.png" alt="">
     </div>
-    <div class="section3">
+    <div class="section3"data-aos="fade-left">
       <img src="Frame 16.png" alt="">
     </div>
     <div class="title4">
@@ -88,7 +89,7 @@
         </p>
     </div>
     <div class="section4">
-      <div class="project">
+      <div class="project" data-aos="zoom-out-down">
         <img src="BOCAFE - Google Chrome 2025-10-29 19-27-12.gif" alt="" />
         <h1>
             BOCAFE -Project Web base in Foundation Study <br />
@@ -99,7 +100,7 @@
             has soft coffee theme.
         </p>
       </div>
-      <div class="project">
+      <div class="project"data-aos="zoom-out-down">
         <img
             src="Fashionsiin - Google Chrome 2025-10-29 19-29-38.gif"
             alt=""/>
@@ -111,7 +112,7 @@
             wiith blue theme.
         </p>
       </div>
-      <div class="project">
+      <div class="project" data-aos="zoom-out-down">
         <img src="Home - Google Chrome 2025-10-29 19-30-46.gif" alt="" />
         <h1>
           Prada -Project Copying the original Prada <br />
@@ -547,6 +548,29 @@
       }
     }
   </script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+   AOS.init(
+    {
+        duration:1000,
+        offset:120,
+        easing:'ease-in-out',
+    }
+  );
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
 </body>
   </body>
 </html>
