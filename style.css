@@ -118,25 +118,8 @@ nav{
     justify-content: center;
     align-items: center;
     margin: auto;
-    overflow: hidden; /* Ensures the content is not revealed until the animation */
-  border-right: .15em solid orange; /* The typwriter cursor */
-  white-space: wrap; /* Keeps the content on a single line */
-  margin: 0 auto; /* Gives that scrolling effect as the typing happens */
-  letter-spacing: .15em; /* Adjust as needed */
-  animation: 
-    typing 3.5s steps(40, end),
-    blink-caret .75s step-end infinite;
-    
-}
-@keyframes typing {
-  from { width: 0 }
-  to { width: 100% }
-}
 
-/* The typewriter cursor effect */
-@keyframes blink-caret {
-  from, to { border-color: transparent }
-  50% { border-color: rgb(55, 55, 55); }
+    
 }
 .text p{
     font-size: 24px;
@@ -160,14 +143,7 @@ nav{
     justify-content: center;
     align-items: center;
     font-family: "Onest", sans-serif;
-    overflow: hidden; /* Ensures the content is not revealed until the animation */
-  border-right: .15em solid rgb(94, 56, 56); /* The typwriter cursor */
-  white-space: nowrap; /* Keeps the content on a single line */
-  margin: 0 auto; /* Gives that scrolling effect as the typing happens */
-  letter-spacing: .15em; /* Adjust as needed */
-  animation: 
-    typing 3.5s steps(40, end),
-    blink-caret .75s step-end infinite;
+
 }
 
 .title h2{
@@ -257,14 +233,6 @@ nav{
     justify-content: center;
     align-items: center;
     transform: scale(1);
-    overflow: hidden; /* Ensures the content is not revealed until the animation */
-  border-right: .15em solid rgb(188, 188, 188); /* The typwriter cursor */
-  white-space: nowrap; /* Keeps the content on a single line */
-  margin: 0 auto; /* Gives that scrolling effect as the typing happens */
-  letter-spacing: .15em; /* Adjust as needed */
-  animation: 
-    typing 3.5s steps(40, end),
-    blink-caret .75s step-end infinite;
 }
 .title p:hover{
     transform: scale(1.1);
@@ -333,14 +301,7 @@ nav{
     text-align: center;
     width: 100%;
     display: flex;
-    overflow: hidden; /* Ensures the content is not revealed until the animation */
-  border-right: .15em solid orange; /* The typwriter cursor */
-  white-space: wrap; /* Keeps the content on a single line */
-  margin: 0 auto; /* Gives that scrolling effect as the typing happens */
-  letter-spacing: .15em; /* Adjust as needed */
-  animation: 
-    typing 3.5s steps(40, end),
-    blink-caret .75s step-end infinite;
+    flex-wrap: wrap;
 }
 
 
@@ -895,6 +856,9 @@ nav{
     .text p{
         font-size: 15px;
     }
+    html{
+        font-size: calc(16px+(24-16)*(100vw-400px)/(800-400));
+    }
     .pic{
         width: 20px;
         height: 20px;
@@ -959,6 +923,9 @@ nav{
     }
     .explore a{
         font-size: 15px;
+    }
+    .off{
+        display: none;
     }
     .explore{
         height: 30px;
@@ -1125,6 +1092,32 @@ nav{
     .end p{
         font-size: 10px;
     }
+    .resume{
+        flex-wrap: wrap;
+        
+    }
+    .script h1{
+        flex-wrap: wrap;
+    }
+    .resume a{
+        transform: scale(-1);
+    }
+    .socia-media a {
+        font-size: 5px;
+    }
+    .social-media{
+        display: none;
+    }
+    .keep{
+        display: none;
+    }
+    .a1{
+        display: none;
+    }
+    header{
+        max-width: 1080px;
+        height: 110px;
+    }
 }
 @media screen and (max-width:360px)
 {
@@ -1152,7 +1145,6 @@ nav{
     }
     .menu{
         width: 100px;
-        background-color: green;
         display:flex;
         
         font-size: 2px;
@@ -1175,6 +1167,9 @@ nav{
         justify-content: center;
         display: flex;
 
+    }
+    .contact-sec{
+        
     }
 
     .script h1 {
@@ -1326,6 +1321,9 @@ nav{
     .resume-text h2{
         margin: 0;
 
+    }
+    .off{
+        display: none;
     }
     .text{
         width: auto;
