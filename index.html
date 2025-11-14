@@ -1,12 +1,576 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    sljdflkdajdsljdsoldsj
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plaster&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+     <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Outlined|Material+Icons+Round|Material+Icons+Sharp|Material+Icons+Two+Tone"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+            <img src="Logo.png" alt="">
+        </div>
+        <div class="menu">
+            <ul class="sidebar">
+                   <li onclick=toggleSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/></svg></a></li>
+              <li><a href="#home" class="item menus">Home</a></li>
+              <li><a href="#about" class="item menus">About</a></li>
+              <li><a href="#project" class="menus">Project</a></li>
+              <li><a href="#contact" class="menus">Contact</a></li>
+            </ul>
+            <ul>
+              <li><a href="#home" class="item menus">Home</a></li>
+              <li><a href="#about" class="item menus">About</a></li>
+              <li><a href="#project" class="item menus">Project</a></li>
+              <li><a href="#contact" class="item menus">Contact</a></li>
+         <li class="menu-button" onclick=toggleSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26"><path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/></svg></a></li>
+            </ul>
+        </div>
+        <a href="" class="download-btn">Download</a>
+      </nav>
+    </header>
+    <div class="hero-section" id="home">
+      <div class="text">
+        <p>🍕<i class="fa-solid fa-arrow-right"></i></p>
+        <div class="pic"><img src="Frame 41.png"" alt="" style="width: 100%;"></div>
+        <p><i class="fa-solid fa-arrow-right"></i> 🔥</p>
+      </div>
+      <div class="title">
+        <h2>Hi, I’m Chhai — 
+        <br>a Front-end Developer who builds modern, responsive websites.</h2>
+        <p>With award-winning branding expertise and a passion for cutting-edge design tools like Figma, I create compelling digital experiences tailored to your needs.</p>
+        <a href="" class="download-btn1">Download Me</a>
+      </div>
+    </div>
+    <div class="company">
+      <img src="company.png" alt="">
+    </div>
+    <div class="section2"data-aos="fade-right">
+      <img src="chhai2.png" alt="">
+    </div>
+    <div class="section3"data-aos="fade-left">
+      <img src="Frame 16.png" alt="">
+    </div>
+    <div class="title4">
+        <p>
+          👾<i class="fa-solid fa-arrow-right"></i>Projects Showcase<i
+            class="fa-solid fa-arrow-right"
+          ></i
+          >👏
+        </p>
+    </div>
+    <div class="section4">
+      <div class="project" data-aos="zoom-out-down">
+        <img src="BOCAFE - Google Chrome 2025-10-29 19-27-12.gif" alt="" />
+        <h1>
+            BOCAFE -Project Web base in Foundation Study <br />
+            Division
+        </h1>
+        <p>
+            A Coffee shop Website that has the clean and high quality products,
+            has soft coffee theme.
+        </p>
+      </div>
+      <div class="project"data-aos="zoom-out-down">
+        <img
+            src="Fashionsiin - Google Chrome 2025-10-29 19-29-38.gif"
+            alt=""/>
+        <h1>
+            Fashion Store- Project for Semester 1 in Foundation Study Division
+        </h1>
+        <p>
+            A Website that has a lot of product to buy has the best quality
+            wiith blue theme.
+        </p>
+      </div>
+      <div class="project" data-aos="zoom-out-down">
+        <img src="Home - Google Chrome 2025-10-29 19-30-46.gif" alt="" />
+        <h1>
+          Prada -Project Copying the original Prada <br />
+          website
+        </h1>
+        <p>
+          A product selling website of prada’s brand with the black and white
+          color pallete.
+        </p>
+      </div>
+    </div>
+    <div class="explore">
+        <a href="#Project">
+          Explore all projects
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+    </div>
+    <div class="script">
+      <h1>
+            I’m Chhai, and I design experiences that people love to use.
+             I focus on making digital products that feel intuitive and easy,
+             while also solving real problems. My goal is to create clean,
+             thoughtful that make a difference for both users and businesses!
+      </h1>
+    </div>
+    
+      <!-- About -->
+
+    <div class="about" id="about">
+      <div class="section1">
+        <img src="Frame 41.png" alt="" class="id-pic" />
+        <h3>KENN Chhai</h3>
+        <p>Front-end Developer</p>
+        <div class="menu-design">
+          <a href="#Project">😍Product Design</a>
+          <a href="#Project">😍Website</a>
+          <a href="#Project">😍Mobile App</a>
+          <a href="#Project">😍Graphic Design</a>
+          <a href="#Project">😍Brand identify Design</a>
+        </div>
+        <span
+            >I am a Front-end developer undergraduate, with a passion for
+            creating engaging and user-friendly digital products. I have
+            developed my skills in Figma, User Experience Design, and User
+            Interface Design through multiple projects, both academic and
+            professional.
+        </span>
+      </div>
+      <div class="title4 skills">
+        <p>
+            👾<i class="fa-solid fa-arrow-right"></i>Interactive Skills
+            Overview<i class="fa-solid fa-arrow-right"></i>👏
+        </p>
+      </div>
+      <div class="programing-lan1">
+        <img src="Frame 64.png" alt="" />
+        <img src="Frame 65 (1).png" alt="">
+        <img src="Frame 65.png" alt="">
+        <img src="Frame 66 (1).png" alt="">
+      </div>
+      <div class="programing-lan1 programing-lan1-ex">
+        <img src="Frame 66 (1).png" alt="">
+        <img src="Frame 66.png" alt="">
+      </div>
+      <div class="title4 skillss  ortjes">
+        <p>
+            👾<i class="fa-solid fa-arrow-right"></i>Soft Skills<i class="fa-solid fa-arrow-right"></i>👏
+        </p>
+      </div>
+      <div class="softskills">
+        <div class="sk">
+          <p>Teamwork</p>
+        </div>
+        <div class="sk">
+            <p>Problem-Solving</p>
+        </div>
+        <div class="sk">
+            <p>Communi-
+            <br>cation</p>
+        </div>
+      </div>
+      <div class="title4 hobbiess">
+        <p>
+          🎐<i class="fa-solid fa-arrow-right"></i>Hobbies<i class="fa-solid fa-arrow-right"></i>🎀
+        </p>
+      </div>
+      <div class="softskills hobbies">
+        <div class="sk sk-1">
+          <h1>✍🏻</h1>
+          <p>Teamwork</p>
+        </div>
+        <div class="sk sk-1">
+          <h1>📖</h1>
+          <p>Drawing</p>
+        </div>
+        <div class="sk sk-1">
+          <h1>🧗🏻‍♂️</h1>
+          <p>Climbing</p>
+        </div>
+      </div>
+      <div class="title4 career"">
+        <p>
+          🎗️<i class="fa-solid fa-arrow-right"></i>Career Highlights<i class="fa-solid fa-arrow-right"></i>🧨
+        </p>
+      </div>
+      <div class="school-experiences">
+        <img src="chhaiii 1.png" alt="">
+        <div class="school-text">
+          <h1>🎓</h1>
+          <h2>PSE-INSTITUTE(SOB)</h2>
+          <p>Technical vocational education training</p>
+          <span>2025 - 2028</span>
+          <div class="rate">
+            <div class="rate-left">
+              <h1>Overall CGPA</h1>
+              <h2>8.22</h2>
+            </div>
+            <div class="rate-left">
+              <h1>Internship Completed</h1>
+              <h2>04+</h2>
+            </div>
+          </div>
+          <small>👉🏻 Redesigned the official website of Christ College of Engineering <br>
+            👉🏻Co-hosted the flagship event of beach hackathon, BEACH HACK 5 <br>
+            👉🏻Hosted first-ever design week in colleges, CODe Design Week ‘23
+          </small>
+        </div>    
+      </div>
+      <div class="school-experiences">
+        <img src="chhaiii 1 (1).png" alt="">
+        <div class="school-text">
+          <h1>🎓</h1>
+          <h2>Cambodia-Japan Friendship <br>
+                    and High school</h2>
+          <p>High School</p>
+          <span>2022 - 2025</span>
+          <div class="rate">
+            <div class="rate-left">
+              <h1>Overall CGPA</h1>
+              <h2>8.22</h2>
+            </div>
+            <div class="rate-left">
+              <h1>Internship Completed</h1>
+              <h2>04+</h2>
+            </div>
+          </div>
+          <small>👉🏻 Redesigned the official website of Christ College of Engineering <br>
+            👉🏻Co-hosted the flagship event of beach hackathon, BEACH HACK 5 <br>
+            👉🏻Hosted first-ever design week in colleges, CODe Design Week ‘23
+          </small>
+        </div>     
+      </div>
+      <div class="school-experiences">
+        <img src="chhaiii 1 (2).png" alt="">
+        <div class="school-text">
+          <h1>🎓</h1>
+          <h2>Preah Ang Pean Primary School</h2>
+          <p>Primary and Secondary school</p>
+          <span>2016 - 2022</span>
+          <div class="rate">
+            <div class="rate-left">
+              <h1>Overall CGPA</h1>
+              <h2>8.22</h2>
+            </div>
+            <div class="rate-left">
+              <h1>Internship Completed</h1>
+              <h2>04+</h2>
+            </div>
+          </div>
+          <small>👉🏻 Redesigned the official website of Christ College of Engineering <br>
+            👉🏻Co-hosted the flagship event of beach hackathon, BEACH HACK 5 <br>
+            👉🏻Hosted first-ever design week in colleges, CODe Design Week ‘23
+          </small>
+        </div>
+      </div>
+      <div class="title4 professional">
+        <p>
+          🎗️<i class="fa-solid fa-arrow-right"></i>Professional Experience<i class="fa-solid fa-arrow-right"></i>🧨
+        </p>  
+      </div>
+      <div class="work-ex">
+        <img src="Frame 57 (1).png" alt="">
+        <img src="Frame 58 (1).png" alt="">
+      </div>
+      <div class="work-ex">
+        <img src="Frame 57 (1).png" alt="">
+        <img src="Frame 58 (1).png" alt="">
+      </div>
+      <div class="resume">
+        <img src="Frame 61.png" alt="">
+        <div class="resume-text">
+          <h1>📄</h1>
+          <p>Grab my resume!</p>
+          <span>With award-winning branding expertise and a passion for cutting-edge 
+                 design tools like Figma, I create compelling digital experiences 
+                  tailored to your needs.</span>
+          <a href="#Project" style="background-color: transparent; color: black;" class="off">Explore all projects<i class="fa-solid fa-arrow-up-right-from-square"></i> </a>
+          <a href="" >Download Me<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+    </div>
+     <!-- Projects -->
+
+    <div class="project-base" id="project">
+      <h1>Showcasing the best!!💬 </h1>
+      <div class="menu-design">
+        <a href="">😍Product Design</a>
+        <a href="">😍Website</a>
+        <a href="">😍Mobile App</a>
+        <a href="">😍Graphic Design</a>
+        <a href="">😍Brand identify Design</a>
+      </div>
+      <div class="section4">
+        <div class="project">
+          <img src="BOCAFE - Google Chrome 2025-10-29 19-27-12.gif" alt="" />
+          <h1>
+            BOCAFE -Project Web base in Foundation Study <br />
+            Division
+          </h1>
+          <p>
+            A Coffee shop Website that has the clean and high quality products,
+            has soft coffee theme.
+          </p>
+        </div>
+        <div class="project">
+          <img
+            src="Fashionsiin - Google Chrome 2025-10-29 19-29-38.gif"
+            alt=""
+          />
+          <h1>
+            Fashion Store- Project for Semester 1 in Foundation Study Division
+          </h1>
+          <p>
+            A Website that has a lot of product to buy has the best quality
+            wiith blue theme.
+          </p>
+        </div>
+        <div class="project">
+          <img src="Home - Google Chrome 2025-10-29 19-30-46.gif" alt="" />
+          <h1>
+            Prada -Project Copying the original Prada <br />
+            website
+          </h1>
+          <p>
+            A product selling website of prada’s brand with the black and white
+            color pallete.
+          </p>
+        </div>
+      </div>
+      <div class="section4">
+        <div class="project">
+          <img src="BOCAFE - Google Chrome 2025-10-29 19-27-12.gif" alt="" />
+          <h1>
+            BOCAFE -Project Web base in Foundation Study <br />
+            Division
+          </h1>
+          <p>
+            A Coffee shop Website that has the clean and high quality products,
+            has soft coffee theme.
+          </p>
+        </div>
+        <div class="project">
+          <img
+            src="Fashionsiin - Google Chrome 2025-10-29 19-29-38.gif"
+            alt=""
+          />
+          <h1>
+            Fashion Store- Project for Semester 1 in Foundation Study Division
+          </h1>
+          <p>
+            A Website that has a lot of product to buy has the best quality
+            wiith blue theme.
+          </p>
+        </div>
+        <div class="project">
+          <img src="Home - Google Chrome 2025-10-29 19-30-46.gif" alt="" />
+          <h1>
+            Prada -Project Copying the original Prada <br />
+            website
+          </h1>
+          <p>
+            A product selling website of prada’s brand with the black and white
+            color pallete.
+          </p>
+        </div>
+      </div>
+      <div class="section4">
+        <div class="project">
+          <img src="BOCAFE - Google Chrome 2025-10-29 19-27-12.gif" alt="" />
+          <h1>
+            BOCAFE -Project Web base in Foundation Study <br />
+            Division
+          </h1>
+          <p>
+            A Coffee shop Website that has the clean and high quality products,
+            has soft coffee theme.
+          </p>
+        </div>
+        <div class="project">
+          <img src="Fashionsiin - Google Chrome 2025-10-29 19-29-38.gif" alt="">
+            
+          <h1>
+            Fashion Store- Project for Semester 1 in Foundation Study Division
+          </h1>
+          <p>
+            A Website that has a lot of product to buy has the best quality
+            wiith blue theme.
+          </p>
+        </div>
+        <div class="project">
+          <img src="Home - Google Chrome 2025-10-29 19-30-46.gif" alt="" />
+          <h1>
+            Prada -Project Copying the original Prada <br />
+            website
+          </h1>
+          <p>
+            A product selling website of prada’s brand with the black and white
+            color pallete.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- contact -->
+
+    <div class="contact" id="contact">
+      <h1>Get in Touch!💬 </h1>
+      <div class="contact-sec">
+        <div class="sec1 keep">
+          <div class="title4 mycontact">
+            <p>
+            🎗️<i class="fa-solid fa-arrow-right"></i>My Contact<i class="fa-solid fa-arrow-right"></i>🧨
+            </p>
+          </div> 
+          <div class="card-main">
+          <div class="card">
+            <h1>💌</h1>
+            <p>chhai.dev@gmail.com</p>
+          </div> 
+          <div class="card">
+            <h1>📞</h1>
+            <p>+855 96 30 80 057</p>
+          </div>
+          </div> 
+          <div class="card-main">
+          <div class="card">
+            <h1>📬</h1>
+            <p>pse.ngo</p>
+          </div> 
+          <div class="card">
+            <h1>📍</h1>
+            <p>pse institute</p>
+          </div>
+          </div> 
+        </div>
+        <div class="sec1" style="text-align: left;align-items: self-start; justify-content: left;">
+          <form action="">
+            <label for="" class="label-text">Full name</label><br>
+            <input type="text" class="input-" placeholder="Name....."><br>
+            <label for="Email" class="label-text" >Email</label><br>
+            <input type="email" class="input-" placeholder="Your email..."><br>
+            <label for="Message" class="label-text">Message</label><br>
+            <input type="text" class="input- input-long" placeholder="Message...">
+          </form>
+        </div>  
+      </div> 
+      <div class="row2">
+        <div class="a1">
+          <div class="roww">
+            <a href="">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a href=""><i class="fa-brands fa-instagram"></i></a>
+            <a href=""><i class="fa-brands fa-facebook"></i></a>
+            <a href=""><i class="fa-brands fa-facebook-messenger"></i></a>
+          </div>
+          <div class="roww">
+            <a href=""><i class="fa-brands fa-telegram"></i></a>
+            <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+            <a href=""><i class="fa-brands fa-tiktok"></i></a>
+            <a href=""><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+        <div class="a1" style="display: inline; text-align: left;">
+          <label for="Sevice" style="font-weight: bold;">Sevice</label><br>
+          <input type="checkbox">
+          <label for="">Web Design</label>
+          <input type="checkbox">
+          <label for="">App Design</label>
+          <input type="checkbox">
+          <label for="">Branding</label><br>
+          <input type="checkbox">
+          <label for="">Dashboard Design</label>
+          <input type="checkbox">
+          <label for="">UX Design</label>
+          <input type="checkbox">
+          <label for="">Other</label>
+          <br>
+          <a href="" style="background-color: transparent;color: black;">Clear Form</a>
+          <a href="">Submit</a>
+        </div>
+      </div>
+    </div>
+
+      <!-- footer -->
+    <div class="footerr">
+      <img src="Frame 28.png" alt="">
+    </div>
+    <div class="keepintouch">
+      <a href=""class="emailme" >Email Me</a>
+      <a href=""
+          class="ach" >Chat on WhatApp</a>
+    </div>
+    <div class="social-media">
+      <a href="" >Telegram</a>
+      <a href="">Instagram</a>
+      <a href="">Discord</a>
+      <a href="">TikTok</a>
+      <a href="">X</a>
+      <a href="">Facebook</a>
+    </div>
+    <div class="end">
+      <p>Made with 🩷 | Developed by <b> Dariya Tum</b></p>
+    </div>
+<script>
+    function toggleSidebar(){
+      const sidebar = document.querySelector('.sidebar')
+      console.log(sidebar);
+      if(sidebar.style.display === 'flex') {
+          sidebar.style.display = 'none'
+      }else{
+        sidebar.style.display = 'flex'
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+   AOS.init(
+    {
+        duration:1000,
+        offset:120,
+        easing:'ease-in-out',
+    }
+  );
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
 </body>
+  </body>
 </html>
-sdfdsfdsfdsdsfsddsffsdfsdfsfdssdffdsfdsdfsd

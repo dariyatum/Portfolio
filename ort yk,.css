@@ -1,0 +1,221 @@
+body{
+    margin: auto;
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    max-width: 100%;
+
+}
+header{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 127px;
+}
+nav{
+    width: 90%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+}
+.logo{
+    width: 10%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+   
+}
+.logo span{
+    font-size: 24px;
+       font-family: "Plaster", system-ui;
+       color: black;
+
+}
+.menu{
+    width: 80%;
+    height: 100px;
+    float: left;
+    padding: 0;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+}
+.menu ul{
+    list-style: none;
+}
+.menu ul li{
+    text-decoration: none;
+    float: left;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-family: "Onest", sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    display: block;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 25px;
+}
+.menu ul li a:hover{
+    background-color: grey;
+    transition: 0.2s;
+}
+.download-btn{
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    font-family: "Onest", sans-serif;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    text-decoration: none;
+
+}
+.download-btn:hover{
+    background-color: grey;
+    transition: 0.4s;
+}
+
+
+
+.container{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    background-color: rgb(255, 255, 255);
+    margin: auto;
+}
+.hero-section{
+    width: 100%;
+    height: 550px;
+}
+.text{
+    border-radius: 25px;
+    width: 303px;
+    height: 51px;
+    background-color: transparent;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    
+}
+.text p{
+    font-size: 24px;
+    color: black;
+    font-weight: 100;
+}
+.pic{
+    width: 29px;
+    height: 29px;
+    background-color: blue;
+    border-radius: 50px;
+    margin: 10px;
+
+}
+.title{
+    width: 1200px;
+    height: 246px;
+    margin: auto;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    font-family: "Onest", sans-serif;
+    text-align: center;
+
+}
+.title h2{
+     font-size: 64px;
+     margin: 0%;
+     margin: 10px 0px;
+}
+.title p{
+    font-size: 34px;
+    margin-top: 10px;
+}
+.download-btn1{
+      text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-family: "Onest", sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    display: block;
+    margin: 10px;
+    width: 120px;
+    height: 40px;
+    background-color: black;
+    border-radius: 25px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin: auto;
+}
+
+
+.company{
+    width: 100%;
+    height: 102px;
+    background-color: pink;
+}
+.company img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.section2{
+    width: 100%;
+    height: 304px;
+}
+.section2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.section3{
+    width: 80%;
+    height: 526px;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+}
+.section3-1{
+    width: 29.72%;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+    margin: 0 10px;
+    float: left;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.section3-1-ex h1{
+    font-size:96px;
+    margin: 0;
+    padding: 0;
+        font-family: "Onest", sans-serif;
+}
+.section3-1-ex p{   
+    font-size: 15px;
+        font-family: "Onest", sans-serif;
+        padding: 0%;
+        margin: 0;
+        text-align: center;
+}
+.section3-1-ex-pic{
+    width: 100%;
+    height: 250px;
+}
+.section3-1-ex-pic img{
+    width: 80%;
+}
+.section3-1 {
+    
+}

@@ -1,0 +1,81 @@
+body{
+    width: 100%;
+    max-width: 100%;
+       font-family: "Onest", sans-serif;
+}
+.container{
+    width: 80%;
+    height: auto;
+    background-color: red;
+    margin: auto;
+}
+.section1{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 40px;
+    
+}
+.id-pic{
+    width: 300px;
+}
+.section1 h3{
+    font-size: 48px;
+    font-weight: 400;
+    margin: 0;
+}
+.section1 p{
+    font-size: 16px;
+    color: grey;
+    margin: 10px;
+}
+.menu-design{
+    width: 100%;
+    height: 51px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu-design a{
+    padding: 10px;
+    border-radius: 25px;
+    border: 2px solid black;
+    margin: 10px;
+    text-decoration: none;
+    color: black;
+}
+.section1 span{
+    font-size: 24px;
+    text-align: center;
+    margin-top: 20px;
+
+} 
+.title4{
+    width: 439px;
+    height: 51px;
+    border-radius: 25px;
+    border: 2px solid black;
+    background-color: transparent;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.title4 p{
+    font-size: 24px;
+    text-align: center;
+}
+.programing-lan1{
+    width: 100%;
+    height: 153px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.programing-lan1 img{
+    margin: 0 40px;
+}
